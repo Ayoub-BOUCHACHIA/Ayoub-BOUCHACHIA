@@ -16,4 +16,4 @@ When not staring at a terminal, I can usually be found:
 - Playing or watching sports
 - Keeping up with the latest tech trends
 
-Connect with me on [LinkedIn](https://www.linkedin.com/in/ayoub-bouchachia).
+Connect with me on [LinkedIn](https://www.linkedin.com/in/ayoub-bouchachia-bb046a172/).
